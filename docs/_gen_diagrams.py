@@ -2,6 +2,8 @@
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
 
+import utils.transport
+import utils.session
 OUT = Path(__file__).resolve().parent
 NAVY = (15, 39, 68)
 NAVY2 = (27, 58, 97)
